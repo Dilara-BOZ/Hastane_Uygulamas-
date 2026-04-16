@@ -1,0 +1,16 @@
+C:\Users\Dilara BOZ\source\repos\Final_Ödevi_Dilara_BOZ\Final_Ödevi_Dilara_BOZ\obj\Debug\Final_Ödevi_Dilara_BOZ.csproj.AssemblyReference.cache
+C:\Users\Dilara BOZ\source\repos\Final_Ödevi_Dilara_BOZ\Final_Ödevi_Dilara_BOZ\obj\Debug\Final_Ödevi_Dilara_BOZ.Properties.Resources.resources
+C:\Users\Dilara BOZ\source\repos\Final_Ödevi_Dilara_BOZ\Final_Ödevi_Dilara_BOZ\obj\Debug\Final_Ödevi_Dilara_BOZ.csproj.GenerateResource.cache
+C:\Users\Dilara BOZ\source\repos\Final_Ödevi_Dilara_BOZ\Final_Ödevi_Dilara_BOZ\obj\Debug\Final_Ödevi_Dilara_BOZ.csproj.CoreCompileInputs.cache
+C:\Users\Dilara BOZ\source\repos\Final_Ödevi_Dilara_BOZ\Final_Ödevi_Dilara_BOZ\bin\Debug\Final_Ödevi_Dilara_BOZ.exe.config
+C:\Users\Dilara BOZ\source\repos\Final_Ödevi_Dilara_BOZ\Final_Ödevi_Dilara_BOZ\bin\Debug\Final_Ödevi_Dilara_BOZ.exe
+C:\Users\Dilara BOZ\source\repos\Final_Ödevi_Dilara_BOZ\Final_Ödevi_Dilara_BOZ\bin\Debug\Final_Ödevi_Dilara_BOZ.pdb
+C:\Users\Dilara BOZ\source\repos\Final_Ödevi_Dilara_BOZ\Final_Ödevi_Dilara_BOZ\bin\Debug\System.Data.SQLite.dll
+C:\Users\Dilara BOZ\source\repos\Final_Ödevi_Dilara_BOZ\Final_Ödevi_Dilara_BOZ\bin\Debug\System.Data.SQLite.xml
+C:\Users\Dilara BOZ\source\repos\Final_Ödevi_Dilara_BOZ\Final_Ödevi_Dilara_BOZ\obj\Debug\Final__d.03428625.Up2Date
+C:\Users\Dilara BOZ\source\repos\Final_Ödevi_Dilara_BOZ\Final_Ödevi_Dilara_BOZ\obj\Debug\Final_Ödevi_Dilara_BOZ.exe
+C:\Users\Dilara BOZ\source\repos\Final_Ödevi_Dilara_BOZ\Final_Ödevi_Dilara_BOZ\obj\Debug\Final_Ödevi_Dilara_BOZ.pdb
+C:\Users\Dilara BOZ\source\repos\Final_Ödevi_Dilara_BOZ\Final_Ödevi_Dilara_BOZ\obj\Debug\Final_Ödevi_Dilara_BOZ.exe.config
+C:\Users\Dilara BOZ\source\repos\Final_Ödevi_Dilara_BOZ\Final_Ödevi_Dilara_BOZ\obj\Debug\Final_Ödevi_Dilara_BOZ.Form1.resources
+C:\Users\Dilara BOZ\source\repos\Final_Ödevi_Dilara_BOZ\Final_Ödevi_Dilara_BOZ\obj\Debug\Final_Ödevi_Dilara_BOZ.FormCagri.resources
+C:\Users\Dilara BOZ\source\repos\Final_Ödevi_Dilara_BOZ\Final_Ödevi_Dilara_BOZ\obj\Debug\Final_Ödevi_Dilara_BOZ.FormBekleme.resources
